@@ -1,0 +1,13 @@
+@startuml
+left to right direction
+
+actor Student
+
+rectangle "University Management System" {
+  Student --> (Login)
+  Student --> (Register)
+  Student --> (View Courses)
+  Student --> (View Results)
+}
+
+@enduml
